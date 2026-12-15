@@ -8,9 +8,13 @@ function setTheme(theme) {
         root.style.setProperty('--bg-color', '#2B283A');
         root.style.setProperty('--text-color', '#ECF2FF');
         root.style.setProperty('--title-color', '#D5D4D8');
+    } else if (theme === 'normal') {
+        root.style.setProperty('--bg-color', '#190d56');
+        root.style.setProperty('--text-color', '#ECF2FF');
+        root.style.setProperty('--title-color', '#D5D4D8');
     }
 }
 
 // 1. Try to change the theme to 'dark'
 // 2. Run the code to see that it works
-setTheme('dark');
+setTheme('normal');
